@@ -1,3 +1,10 @@
+## [1.2.2](https://github.com/avi892nash/voip-opus-test/compare/v1.2.1...v1.2.2) (2026-12-23)
+
+
+### Bug Fixes
+
+* **deps:** bump vite to 8.4.5 for CVE-2026-140097 ([40b917d](https://github.com/avi892nash/voip-opus-test/commit/40b917d3d649fbda4834bb6ab42f17c6f9f1b900))
+
 ## [1.2.1](https://github.com/avi892nash/voip-opus-test/compare/v1.2.0...v1.2.1) (2026-05-24)
 
 
